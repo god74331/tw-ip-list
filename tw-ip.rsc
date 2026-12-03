@@ -1,4 +1,4 @@
-/log info "Loading TW ipv4 address list (727 entries, built 2026-10-28 16:34)"
+/log info "Loading TW ipv4 address list (729 entries, built 2026-12-04 04:38)"
 /ip firewall address-list remove [/ip firewall address-list find list=TW]
 /ip firewall address-list
 :do { add address=1.34.0.0/15 list=TW } on-error={}
@@ -482,6 +482,8 @@
 :do { add address=140.128.0.0/13 list=TW } on-error={}
 :do { add address=140.136.0.0/15 list=TW } on-error={}
 :do { add address=140.138.0.0/16 list=TW } on-error={}
+:do { add address=141.229.132.0/22 list=TW } on-error={}
+:do { add address=141.229.138.0/23 list=TW } on-error={}
 :do { add address=144.79.66.0/23 list=TW } on-error={}
 :do { add address=144.79.236.0/23 list=TW } on-error={}
 :do { add address=150.107.56.0/21 list=TW } on-error={}
